@@ -246,5 +246,6 @@
   { "ip": "72.61.39.156:27015", "game": "CSGO", "type": "Zombie Mod", "owner": "ZombieMod" },
   { "ip": "181.215.45.89:27015", "game": "CSGO", "type": "Zombie Mod", "owner": "ZombieMod" },
   { "ip": "131.196.196.196:27540", "game": "CSGO", "type": "Mix 5v5", "owner": "Effexo" },
-  { "ip": "76.13.235.154:27018", "game": "CSGO", "type": "Competitivo", "owner": "3y33 ARG" }
+  { "ip": "76.13.235.154:27018", "game": "CSGO", "type": "Competitivo", "owner": "3y33 ARG" },
+  { "ip": "45.95.31.29:27215", "game": "CS2", "type": "HNS", "owner": "Synapse" }
 ]
